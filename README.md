@@ -24,7 +24,7 @@
 💻 Apaixonado por **PHP**, **JavaScript** e **Laravel**  
 🚀 Sempre construindo algo novo  
 📫 [alexandresouzamoreiradev@gmail.com](mailto:alexandresouzamoreiradev@gmail.com)  
-🔗 [LinkedIn](https://www.linkedin.com/in/alexandredev7/) • [Instagram](https://www.instagram.com/xand1.7/)
+🔗 [LinkedIn](https://www.linkedin.com/in/alexandresouzadev07/) • [Instagram](https://www.instagram.com/xand1.7/)
  
 ---
  
