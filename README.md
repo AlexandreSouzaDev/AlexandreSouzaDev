@@ -17,4 +17,4 @@ Por aqui você encontra desde testes técnicos de vagas até projetos autorais, 
 [![Gmail](https://img.shields.io/badge/Gmail-2B2B2B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alexandresouzamoreiradev@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/xand1.7/)
 
-<sub>🕷️ Com grandes poderes vêm grandes responsabilidades, inclusive a de escrever codigos limpos.</sub>
+<sub>🕷️ Com grandes poderes vêm grandes responsabilidades, inclusive a de escrever testes.</sub>
