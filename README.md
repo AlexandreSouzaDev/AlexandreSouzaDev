@@ -1,98 +1,20 @@
-# 🕷️ Alexandre de Souza Moreira
- 
-<div align="center">
- 
-```
-  ╔══════════════════════════════════════════════════════╗
-  ║  "Com grandes poderes vêm grandes responsabilidades" ║
-  ║                                    — Tio Ben Parker  ║
-  ╚══════════════════════════════════════════════════════╝
-```
- 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Bebas+Neue&size=28&pause=1000&color=E8192C&center=true&vCenter=true&width=600&lines=Desenvolvedor+Full-Stack;Especialista+em+Laravel+%2C+PHP+e+JS;Construindo+a+web+um+commit+de+cada+vez;Vitória+%2F+ES+%F0%9F%95%B7%EF%B8%8F)](https://git.io/typing-svg)
- 
-</div>
- 
+## Oi, eu sou o Alexandre, desenvolvedor full-stack com foco em back-end 🕷️
+
+Sou de Vitória (ES) e trabalho principalmente com **PHP e Laravel**. Fui estagiário de Engenharia de Software na **Digital2B** (2024–2025, remoto) e hoje estou construindo o **[Cão-Panheiro](https://github.com/AlexandreSouzaDev/Cao-Panheiro)**, um app de match entre cachorros com busca por distância, likes em tempo real e chat entre tutores.
+
+Por aqui você encontra desde testes técnicos de vagas até projetos autorais, todos com o código aberto.
+
+<br />
+
+<img src="https://skillicons.dev/icons?i=php,laravel,js,html,css,tailwind,mysql,docker,git&theme=dark" alt="PHP, Laravel, JavaScript, HTML, CSS, Tailwind, MySQL, Docker e Git" />
+
+<sub>Explorando também: React e Node.js</sub>
+
 ---
- 
-<img align="right" width="200" src="https://media.giphy.com/media/xT9IgG50Lg7russbDa/giphy.gif" alt="Spider-Man swinging"/>
- 
-### 👋 Olá, sou o Alexandre!
- 
-🕷️ **Full-Stack Developer** com foco no back-end  
-📍 Vitória, ES — Brasil  
-💻 Apaixonado por **PHP**, **JavaScript** e **Laravel**  
-🚀 Sempre construindo algo novo  
-📫 [alexandresouzamoreiradev@gmail.com](mailto:alexandresouzamoreiradev@gmail.com)  
-🔗 [LinkedIn](https://www.linkedin.com/in/alexandresouzadev07/) • [Instagram](https://www.instagram.com/xand1.7/)
- 
----
- 
-## 🦸 Stack de Superpoderes
- 
-> *Todo herói tem seus equipamentos. Esses são os meus:*
- 
-### 🕸️ Principais habilidades
-![PHP](https://img.shields.io/badge/PHP-0D1117?style=for-the-badge&logo=php&logoColor=777BB4)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6)
- 
-### 🧰 Ferramentas & Frameworks
-![Laravel](https://img.shields.io/badge/Laravel-0D1117?style=for-the-badge&logo=laravel&logoColor=FF2D20)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-0D1117?style=for-the-badge&logo=bootstrap&logoColor=7952B3)
-![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1)
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032)
-![VS Code](https://img.shields.io/badge/VSCode-0D1117?style=for-the-badge&logo=visual-studio-code&logoColor=007ACC)
- 
-### 📚 Estudando agora
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=node.js&logoColor=339933)
-![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB)
- 
----
- 
-## 🏙️ Projetos em Destaque
- 
-> *Assim como o Homem-Aranha protege Nova York, esses projetos protegem meu portfólio:*
- 
-| 🕷️ Projeto | 🛠️ Tech | 📝 Descrição |
-|---|---|---|
-| [LandingPage Homem-Aranha](https://github.com/AlexandreSouzaDev/LandingPageHomemAranha) | HTML · CSS · JS | Landing page interativa com Canvas API e animações |
-| [CRUD com Laravel](https://github.com/AlexandreSouzaDev/crud-com-laravel) | PHP · Laravel | Sistema completo de gerenciamento com Laravel |
-| [Gerenciador de Livros](https://github.com/AlexandreSouzaDev/gerenciador-de-livros) | PHP | Aplicação para catalogar e gerenciar livros |
-| [Jogo da Memória Rick & Morty](https://github.com/AlexandreSouzaDev/Jogo-da-memoria-Rick-and-Mory) | JavaScript | Jogo da memória com tema Rick and Morty |
-| [Teste Full Stack React](https://github.com/AlexandreSouzaDev/Teste-full-stack-com-react) | React · JS | Aplicação full stack com React |
-| [SainTCor](https://github.com/AlexandreSouzaDev/SainTCor) | CSS | Projeto de design e estilização avançada |
- 
----
- 
-## 📊 Estatísticas do Aranha
- 
-<div align="center">
- 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=AlexandreSouzaDev&theme=dark&hide_border=true&ring=e8192c&fire=e8192c&currStreakLabel=e8192c&background=0D1117)
- 
-</div>
- 
----
- 
-## 🕸️ Conecte-se comigo
- 
-<div align="center">
- 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/alexandredev07/)
-[![Instagram](https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/xand1.7/)
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AlexandreSouzaDev)
-[![Gmail](https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:alexandresouzamoreiradev@gmail.com)
- 
-</div>
- 
----
- 
-<div align="center">
- 
-```
-  🕷️  Seja bem-vindo ao meu perfil, vizinho!  🕷️
-```
- 
-</div>
+
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-E8192C?style=for-the-badge&logo=githubpages&logoColor=white)](https://alexandresouzadev.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexandresouzadev07/)
+[![Gmail](https://img.shields.io/badge/Gmail-2B2B2B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alexandresouzamoreiradev@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/xand1.7/)
+
+<sub>🕷️ Com grandes poderes vêm grandes responsabilidades, inclusive a de escrever testes.</sub>
