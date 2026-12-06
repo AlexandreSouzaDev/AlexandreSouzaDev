@@ -1,6 +1,6 @@
 ## Oi, eu sou o Alexandre, desenvolvedor full-stack com foco em back-end 🕷️
 
-Sou de Vitória (ES) e trabalho principalmente com **PHP e Laravel**. Fui estagiário de Engenharia de Software na **Digital2B** (2024–2025, remoto) e hoje estou construindo o **[Cão-Panheiro](https://github.com/AlexandreSouzaDev/Cao-Panheiro)**, um app de match entre cachorros com busca por distância, likes em tempo real e chat entre tutores.
+Sou de Vitória (ES) e trabalho principalmente com **PHP e Laravel**. Fui estagiário de Engenharia de Software na **Digital2B** (2024–2025, remoto)
 
 Por aqui você encontra desde testes técnicos de vagas até projetos autorais, todos com o código aberto.
 
